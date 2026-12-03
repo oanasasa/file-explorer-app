@@ -11,15 +11,15 @@ You need **Node.js v18+** and **npm v9+** installed.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/file-explorer.git
-cd file-explorer
+git clone https://github.com/oanasasa/file-explorer-app.git
+cd file-explorer-app
 ```
 
 ### 2. Configure the server
 
 ```bash
 cd server
-cp .env
+cp .env.example .env
 ```
 
 Open `server/.env` and set the two variables:
@@ -55,17 +55,6 @@ npm run dev
 App is now running at `http://localhost:5173`.
 
 > Both terminals need to stay open at the same time.
-
----
-
-## Running with Docker
-
-```bash
-docker-compose up --build
-```
-
-- Frontend → `http://localhost:5173`
-- Backend → `http://localhost:3000`
 
 ---
 
@@ -119,7 +108,7 @@ npm test
 ## Project structure
 
 ```
-file-explorer/
+file-explorer-app/
 ├── server/
 │   ├── src/
 │   │   ├── routes/
@@ -133,7 +122,7 @@ file-explorer/
 │   │   └── tests/
 │   │       ├── fileController.test.ts
 │   │       └── fixtures/           # Test files used by server tests
-│   ├── .env                        # Your local config (not committed)
+│   ├── .env.example                # Copy to .env and set your root folder
 │   ├── server.ts               # Express app setup
 │   ├── vitest.config.ts
 │   └── Dockerfile
